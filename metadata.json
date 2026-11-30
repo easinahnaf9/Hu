@@ -1,0 +1,6 @@
+{
+  "name": "FBVault - Facebook Video Downloader",
+  "description": "Paste any public Facebook video, Reel, or Watch link to preview and download in HD and SD MP4 quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
